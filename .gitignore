@@ -1,0 +1,49 @@
+# Build outputs
+build/
+out/
+
+# IDE / editor / temporary directories
+.vs/
+.vscode/
+.idea/
+.tmp_cwd/
+
+# Local references & scratch artifacts
+refs/
+
+# Runtime logs, telemetry, caches, and screenshots
+*.log
+*.csv
+*.cache
+*.dmp
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Compiled binaries, debug symbols, libraries, and archives
+*.pdb
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.ilk
+*.iobj
+*.ipdb
+*.zip
+*.7z
+*.rar
+
+# MSVC / OS clutter
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# Official Intel XeSS 3 SDK binaries, import libs, docs, and samples
+# (Only headers under third_party/xess_sdk/inc/ and license notices are needed for building)
+third_party/xess_sdk/bin/
+third_party/xess_sdk/lib/
+third_party/xess_sdk/doc/
+third_party/xess_sdk/samples/
